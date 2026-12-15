@@ -6,7 +6,8 @@
 
 Entered in the make.fun bounty: https://make.fun/bounty/u-bryanphan-tiny-rle-shortest-node-22-run-length-a7ee009e
 
-`main.mjs` (222 bytes, Node 22, standard library only, no network) reads each
-`/input/<id>.in` and writes `/output/<id>.out` with each maximal run encoded
-as `<count><char>`. Verified on the public sample:
-AAABBC/ZZZZZ/ABBBAA -> 3A2B1C/5Z/1A3B2A.
+`main.mjs` (Node 22, standard library only, no network) reads each
+`/input/<id>.in` and writes `/output/<id>.out`, encoding every maximal run
+as `<count><char>` and preserving line breaks between input lines.
+Verified on the public sample: AAABBC/ZZZZZ/ABBBAA -> 3A2B1C/5Z/1A3B2A,
+plus empty-line and single-character edge cases.
